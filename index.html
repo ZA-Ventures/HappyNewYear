@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Your lovedone left you a surprise</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,800&family=Great+Vibes&family=Monoton&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="bg"></div>
+<canvas id="c" aria-label="Lights forming the year"></canvas>
+
+<div id="hero" hidden>
+  <div class="neon" id="hny" aria-label="Happy New Year"></div>
+  <div id="who"></div>
+  <div id="sub">Wishing You a Happy New Year 2027</div>
+  <button class="go" id="next">Make a Wish</button>
+</div>
+<div id="toast" role="status" hidden></div>
+
+<div class="panel" id="lock">
+  <h1 class="head"><span class="soft">Someone Kept a Little Light</span><span class="bold">Aside <em>For You</em></span></h1>
+  <input id="code" type="password" placeholder="PIN" autocomplete="off" aria-label="Secret word or number">
+  <input id="name" maxlength="20" placeholder="@username" autocomplete="off" aria-label="Their name">
+  <div id="err" aria-live="polite"></div>
+  <button class="go" id="open">Unlock</button>
+</div>
+
+<div class="panel" id="charge" hidden>
+  <h1 class="head"><span class="soft">Keep the Memories,<br>Leave the Worries</span><span class="bold">Hold to let <em>2026</em> go</span></h1>
+  <button id="hold"><span>Press<br>& Hold</span></button>
+</div>
+
+<div class="panel" id="end" hidden>
+  <h1 id="title" aria-live="polite">Happy New Year!</h1>
+  <p id="msg"></p>
+  <input id="wish" maxlength="30" placeholder="Make Your Wish" aria-label="Your wish">
+  <div class="row">
+    <button id="send">My Wish</button>
+    <button id="again">Replay</button>
+    <button id="mute">Sound</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
