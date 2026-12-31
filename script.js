@@ -1,5 +1,5 @@
 // ===== EDIT THESE =====
-const SECRET = "2027";
+const SECRET = "2026";
 const GREETING = "Wishing you a year filled with happiness, beautiful memories, new adventures, and every little thing your heart desires.";
 // Tip: share as 2027.html?to=Sara to fill in the name automatically.
 
